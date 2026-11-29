@@ -41,10 +41,11 @@ const BOOST_MULTIPLIERS = {
 };
 
 const SONG_RATE_BONUSES = {
+  "PU選曲": { low: 42, one: 54, high: 50 },
+  "Holiday Dream": { low: 30, one: 39, high: 36 },
   "We are GAMERS!!!": { low: 40, one: 52, high: 48 },
   "奏": { low: 40, one: 52, high: 48 },
-  "恋愛サーキュレーション": { low: 14, one: 18, high: 17 },
-  "PU選曲": { low: 42, one: 54, high: 50 }
+  "恋愛サーキュレーション": { low: 14, one: 18, high: 17 }
 };
 
 const VALID_BOOST_COUNTS = ["0", "1", "2", "3", "5", "10"];
