@@ -21,5 +21,12 @@ window.RALLY_DATA = [
     dream: 36826704,
     diamond: 7371980,
     platinum: 3586737
-  }
+  },
+  {
+    order: 4,
+    name: "童心踊るTwinkle Night",
+    dream: 44220656,
+    diamond: 11894786,
+    platinum: 7540408
+  },
 ];

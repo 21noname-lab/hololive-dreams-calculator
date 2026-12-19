@@ -146,4 +146,12 @@ window.SPOTLIGHT_DATA = [
     diamond: 2142706,
     platinum: 1329048
   },
+   {
+    order: 19,
+    name: "大空スバル",
+    shortName: "スバル",
+    dream: 15856756,
+    diamond: 3084427,
+    platinum: 1694280
+  },
 ];
