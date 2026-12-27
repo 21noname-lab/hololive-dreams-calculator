@@ -154,4 +154,28 @@ window.SPOTLIGHT_DATA = [
     diamond: 3084427,
     platinum: 1694280
   },
+  {
+    order: 20,
+    name: "ハコス・ベールズ",
+    shortName: "ハコス",
+    dream: 8517692,
+    diamond: 2367252,
+    platinum: 1352142
+  },
+   {
+    order: 21,
+    name: "尾丸ポルカ",
+    shortName: "ポルカ",
+    dream: 9062281,
+    diamond: 2360595,
+    platinum: 1367856
+  },
+   {
+    order: 22,
+    name: "一条莉々華",
+    shortName: "莉々華",
+    dream: 8162761,
+    diamond: 2350655,
+    platinum: 1389634
+  },
 ];
